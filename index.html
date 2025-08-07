@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดตามราคาทองคำ</title>
+  
+  <!-- เพิ่มฟอนต์สำหรับภาษาไทย -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <!-- สไตล์พื้นฐานสำหรับ input type date -->
+  <style>
+    body {
+      font-family: 'Kanit', sans-serif;
+      background-color: #111827;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+    #app {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+
+  <!-- สคริปต์สำหรับปรับแต่งปฏิทิน -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // ปรับแต่งการแสดงผลของ input type date
+      const dateInputs = document.querySelectorAll('input[type="date"]');
+      dateInputs.forEach(input => {
+        input.addEventListener('focus', () => {
+          input.showPicker();
+        });
+      });
+    });
+  </script>
+</body>
+</html>

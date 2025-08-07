@@ -1,0 +1,18 @@
+# Dependency directories
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Build files
+dist/
+out/
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+
+# Bun debug logs
+.bun-debug.log
